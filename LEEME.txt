@@ -1,0 +1,26 @@
+============================================================
+  MINI SISTEMA DE ANALISIS GENOMICO (HIV / K-MERS)
+  Estructura de Datos y Algoritmos II - Universidad de Lima
+============================================================
+
+INSTRUCCIONES DE EJECUCION EN CODE::BLOCKS:
+1. Descomprima la carpeta ProyectoGenomico/ en su computadora.
+2. Abra el archivo ProyectoGenomico.cbp con Code::Blocks.
+3. Presione F9 (Build and Run) para compilar y ejecutar el proyecto.
+4. En el menu principal:
+   - Seleccione la opcion 1 y presione Enter para cargar automaticamente
+     el archivo FASTA incluido en la misma carpeta:
+     HIV2_ALL_2021_env_DNA.2000 (2).fasta
+   - Seleccione la opcion 3 e ingrese un identificador (por ejemplo:
+     MAC.US.x.239.M33262).
+   - Use las opciones 4, 5, 6 y 7 para probar Double Hashing, busqueda
+     de k-mers, Max-Heap y el Grafo/Matriz de Adyacencia (Khan et al., 2024).
+
+ESTRUCTURA DE ARCHIVOS:
+- Utilidades.h            : struct DNASequence y funciones auxiliares.
+- HashLinearProbing.h/.cpp: Tabla Hash 1 con Linear Probing y rehashing primo.
+- HashDoubleHashing.h/.cpp: Tabla Hash 2 con Double Hashing (tamano 4^k).
+- MaxHeap.h/.cpp          : Max-Heap para extraer los N k-mers mas frecuentes.
+- ListaLados.h/.cpp       : Nodo de lista enlazada ponderada para el grafo.
+- Grafo.h/.cpp            : Grafo dirigido ponderado y matriz de adyacencia.
+- main.cpp                : Parser FASTA y menu textual interactivo.
